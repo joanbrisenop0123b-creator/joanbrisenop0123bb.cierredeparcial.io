@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>COBAT Pro</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body { margin:0; font-family:Arial; background:#f4f6f9; }
+
+/* LOGIN */
+#login { display:flex; justify-content:center; align-items:center; height:100vh; }
+.box { background:white; padding:30px; border-radius:10px; text-align:center; }
+input { padding:10px; margin:10px; width:80%; }
+
+button {
+    background:#2563eb;
+    color:white;
+    padding:10px;
+    border:none;
+    cursor:pointer;
+}
+
+/* APP */
+#app { display:none; }
+
+header {
+    background:#1e3a8a;
+    color:white;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+}
+
+.container { padding:20px; }
+
+.card {
+    background:white;
+    padding:20px;
+    margin:10px 0;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+/* PANEL */
+.panel {
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    margin-top:20px;
+}
+
+/* DARK */
+.dark { background:#0f172a; color:white; }
+.dark .card, .dark .panel, .dark .box { background:#1e293b; }
+</style>
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<div id="login">
+    <div class="box">
+        <h2>Login COBAT</h2>
+        <input id="user" placeholder="Usuario">
+        <button onclick="login()">Entrar</button>
+    </div>
+</div>
+
+<!-- APP -->
+<div id="app">
+
+<header>
+    <h2>Plataforma COBAT</h2>
+    <div>
+        <button onclick="modoOscuro()">🌙</button>
+        <button onclick="logout()">Salir</button>
+    </div>
+</header>
+
+<div class="container">
+
+<h3>Parciales</h3>
+
+<div class="card" onclick="abrir('p1')">📘 Primer Parcial</div>
+<div class="card" onclick="abrir('p2')">📗 Segundo Parcial</div>
+<div class="card" onclick="abrir('p3')">📕 Tercer Parcial</div>
+
+<div id="panel" class="panel" style="display:none;">
+
+<h3 id="titulo"></h3>
+
+<input id="tareaInput" placeholder="Nueva tarea">
+<button onclick="agregarTarea()">Agregar</button>
+
+<div id="tareas"></div>
+
+<hr>
+
+<input type="file" onchange="subir(event)">
+<div id="archivos"></div>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+let parcialActual = "";
+
+// LOGIN
+function login() {
+    let u = document.getElementById("user").value;
+    if (!u) return alert("Escribe un nombre");
+
+    localStorage.setItem("usuario", u);
+    iniciar();
+}
+
+function iniciar() {
+    if (localStorage.getItem("usuario")) {
+        document.getElementById("login").style.display = "none";
+        document.getElementById("app").style.display = "block";
+    }
+}
+iniciar();
+
+function logout() {
+    localStorage.removeItem("usuario");
+    location.reload();
+}
+
+// ABRIR PARCIAL
+function abrir(p) {
+    parcialActual = p;
+
+    document.getElementById("panel").style.display = "block";
+    document.getElementById("titulo").innerText = p.toUpperCase();
+
+    cargar();
+}
+
+// TAREAS
+function agregarTarea() {
+    let input = document.getElementById("tareaInput");
+    let texto = input.value;
+
+    if (!texto) return;
+
+    let datos = JSON.parse(localStorage.getItem(parcialActual+"-t")) || [];
+    datos.push(texto);
+    localStorage.setItem(parcialActual+"-t", JSON.stringify(datos));
+
+    input.value = "";
+    cargar();
+}
+
+// ARCHIVOS
+function subir(e) {
+    let nombre = e.target.files[0].name;
+
+    let datos = JSON.parse(localStorage.getItem(parcialActual+"-a")) || [];
+    datos.push(nombre);
+    localStorage.setItem(parcialActual+"-a", JSON.stringify(datos));
+
+    cargar();
+}
+
+// CARGAR
+function cargar() {
+    let tareas = JSON.parse(localStorage.getItem(parcialActual+"-t")) || [];
+    let archivos = JSON.parse(localStorage.getItem(parcialActual+"-a")) || [];
+
+    let tDiv = document.getElementById("tareas");
+    let aDiv = document.getElementById("archivos");
+
+    tDiv.innerHTML = "<h4>Tareas:</h4>";
+    tareas.forEach(t => tDiv.innerHTML += "<p>📝 "+t+"</p>");
+
+    aDiv.innerHTML = "<h4>Archivos:</h4>";
+    archivos.forEach(a => aDiv.innerHTML += "<p>📄 "+a+"</p>");
+}
+
+// DARK MODE
+function modoOscuro() {
+    document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>

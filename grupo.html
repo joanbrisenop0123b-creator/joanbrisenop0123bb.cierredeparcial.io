@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>SOLO PURO COBAT</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- FAVICON -->
+    <link rel="icon" href="https://pbs.twimg.com/profile_images/1798469218972663808/SfOv1oV6_400x400.jpg">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+        }
+
+        header {
+            background: #1e3a8a;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #2563eb;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+
+        .hero {
+            background: url('https://www.cobat.edu.mx/wp-content/uploads/sites/79/2012/03/COMPUTO_P01.jpg') center/cover;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .btn {
+            background: #2563eb;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+
+        .container {
+            padding: 30px;
+        }
+
+        .cards {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            cursor: pointer;
+            flex: 1;
+            min-width: 250px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        /* PARCIALES */
+        .contenido {
+            margin-top: 30px;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .oculto {
+            display: none;
+        }
+
+        .parcial {
+            display: none;
+            animation: aparecer 0.5s ease;
+        }
+
+        @keyframes aparecer {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        footer {
+            background: #1e3a8a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>SUMODULO 1- PAGINAS DE DISEÑO</h1>
+    <p>Disponible solo los Lunes y Martes</p>
+</header>
+
+<nav>
+    <a href="#">Inicio</a>
+    <a href="#">Materia</a>
+    <a href="#">Parciales</a>
+    <a href="#">General</a>
+</nav>
+
+<section class="hero">
+    <h1>INFORMATICA 2023-2026</h1>
+    <p>Un dia mas, otro trabajo mas</p>
+    <br>
+    <a href="#" class="btn">Iniciar con nueva evidencia</a>
+</section>
+
+<div class="container">
+
+    <div class="section">
+        <h2>De que va la materia?</h2>
+        <p>
+        La materia es acerca de las paginas web, el objetivo es como saber crear una usando HTML...
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>PARCIALES</h2>
+
+        <div class="cards">
+            <div class="card" onclick="mostrarParcial('p1')">
+                <h3>Primer parcial</h3>
+                <p>Del 9 de febrero hasta 10 de marzo del 2026.</p>
+            </div>
+
+            <div class="card" onclick="mostrarParcial('p2')">
+                <h3>Segundo parcial</h3>
+                <p>Del 10 de marzo hasta el 28 de abril del 2026.</p>
+            </div>
+
+            <div class="card" onclick="mostrarParcial('p3')">
+                <h3>Tercer parcial</h3>
+                <p>Del 28 de abril hasta el 16 de junio del 2026.</p>
+            </div>
+        </div>
+
+        <div id="contenidoParcial" class="contenido oculto">
+
+            <div id="p1" class="parcial">
+                <h2>Primer Parcial</h2>
+                <p>Aquí es para publicar tareas, evidencias, trabajos, etc.</p>
+            </div>
+
+            <div id="p2" class="parcial">
+                <h2>Segundo Parcial</h2>
+                <p>Aquí es para publicar tareas, evidencias, trabajos, etc.</p>
+            </div>
+
+            <div id="p3" class="parcial">
+                <h2>Tercer Parcial</h2>
+                <p>Aquí es para publicar tareas, evidencias, trabajos, etc.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+<div class="section">
+    <h2>SUMODULO 1</h2>
+
+    <p class="justificado">
+        Si no sabes nada de como crear una pagina web, no sabes que es index, html, etc.pues estos videos son ideales para ti, son para novatos como yo xd.
+    </p>
+
+    <div class="centro">
+        <img src="https://web.dev/static/html/image/hero-html.png?hl=es-419" width="180">
+        <img src="https://www.comparapps.com/wp-content/uploads/2019/08/Como-Crear-Una-Pagina-Web.jpg" width="215">
+    </div>
+
+<footer class="footer">
+    <a href="home.html" class="boton-volver">⬅ Volver al menú</a>
+</footer>
+
+
+</div>
+
+<div class="section">
+    <h2>VIDEOS DE COMO CREAR UNA PAGINA WEB</h2>
+
+    <div class="centro">
+
+        <!-- Video normal -->
+        <iframe width="350" height="200"
+        src="https://www.youtube.com/embed/EvKm8yhM7V8"
+        title="Video normal"
+        frameborder="0"
+        allowfullscreen>
+        </iframe>
+
+        <!-- 🔇 Video en silencio -->
+        <iframe width="350" height="200"
+        src="https://www.youtube.com/embed/10GHKjgQIR0?mute=1"
+        title="Video en silencio"
+        frameborder="0"
+        allowfullscreen>
+        </iframe>
+
+        <!-- ⚡ Video automático -->
+        <iframe width="350" height="200"
+        src="https://www.youtube.com/embed/yJcoqOBklK4?autoplay=1&mute=1"
+        title="Video automático"
+        frameborder="0"
+        allow="autoplay"
+        allowfullscreen>
+        </iframe>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 PURO COBAT DEL 604 - Todos los derechos reservados</p>
+</footer>
+
+<script>
+function mostrarParcial(id) {
+    let contenedor = document.getElementById("contenidoParcial");
+    let parciales = document.querySelectorAll(".parcial");
+
+    contenedor.classList.remove("oculto");
+
+    parciales.forEach(p => p.style.display = "none");
+
+    document.getElementById(id).style.display = "block";
+
+    contenedor.scrollIntoView({ behavior: "smooth" });
+}
+</script>
+
+</body>
+</html>

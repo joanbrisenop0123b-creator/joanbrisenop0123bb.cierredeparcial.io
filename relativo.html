@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Posicionamiento Relativo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#111827,#1f2937);
+    color:white;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+
+.container{
+    width:100%;
+    max-width:1000px;
+    text-align:center;
+}
+
+h1{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.subtitulo{
+    color:#cbd5e1;
+    margin-bottom:50px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+/* Tarjetas */
+.card{
+    background:rgba(255,255,255,0.08);
+    border-radius:20px;
+    padding:30px;
+    backdrop-filter:blur(10px);
+    transition:0.3s;
+    position:relative;
+}
+
+.card:hover{
+    top:-10px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* Ícono relativo */
+.icono{
+    position:relative;
+    left:10px;
+    top:5px;
+    font-size:50px;
+    margin-bottom:15px;
+    display:inline-block;
+    animation:flotar 2s infinite ease-in-out;
+}
+
+@keyframes flotar{
+    0%{ transform:translateY(0px); }
+    50%{ transform:translateY(-8px); }
+    100%{ transform:translateY(0px); }
+}
+
+.card h2{
+    margin-bottom:15px;
+    color:#38bdf8;
+}
+
+.card p{
+    color:#d1d5db;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Posicionamiento Relativo</h1>
+    <p class="subtitulo">
+        Ejemplos modernos usando <strong>position: relative</strong> en CSS.
+    </p>
+
+    <div class="grid">
+
+        <!-- Ejemplo 1 -->
+        <div class="card">
+            <div class="icono">⭐</div>
+            <h2>Ícono Relativo</h2>
+            <p>
+                El ícono fue movido ligeramente usando las propiedades
+                <strong>left</strong> y <strong>top</strong>.
+            </p>
+        </div>
+
+        <!-- Ejemplo 2 -->
+        <div class="card">
+            <div class="icono">🎨</div>
+            <h2>Tarjeta Superpuesta</h2>
+            <p>
+                La tarjeta sube ligeramente al pasar el cursor gracias
+                al posicionamiento relativo.
+            </p>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

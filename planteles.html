@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Planteles | COBAT</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+/* HEADER */
+
+header{
+background:white;
+padding:20px;
+text-align:center;
+box-shadow:0 2px 15px rgba(0,0,0,.08);
+}
+
+header h1{
+color:#B90E0A;
+}
+
+header p{
+color:#555;
+}
+
+/* BANNER */
+
+.banner{
+height:300px;
+background:url('https://www.cobat.edu.mx/wp-content/uploads/sites/79/2012/03/FACHADA_P01.jpg') center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+text-align:center;
+}
+
+.banner h1{
+background:rgba(0,0,0,.5);
+padding:20px;
+border-radius:8px;
+}
+
+/* CONTENIDO */
+
+.contenedor{
+padding:60px 80px;
+animation:fadeIn 1s ease;
+}
+
+.contenedor h1{
+color:#B90E0A;
+margin-bottom:20px;
+}
+
+.justificado{
+line-height:1.7;
+color:#444;
+margin-bottom:30px;
+}
+
+/* VIDEOS */
+
+.videos{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+gap:30px;
+margin-top:30px;
+}
+
+.card-video{
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card-video:hover{
+transform:translateY(-5px);
+}
+
+.card-video h2{
+color:#710C04;
+margin-bottom:15px;
+}
+
+.card-video iframe{
+width:100%;
+height:220px;
+border-radius:8px;
+}
+
+/* BOTONES */
+
+.enlaces-retorno{
+margin-top:40px;
+text-align:center;
+}
+
+.enlaces-retorno a{
+background:#B90E0A;
+color:white;
+padding:12px 25px;
+text-decoration:none;
+border-radius:6px;
+margin:10px;
+display:inline-block;
+transition:.3s;
+}
+
+.enlaces-retorno a:hover{
+background:#710C04;
+}
+
+/* FOOTER */
+
+footer{
+background:#B90E0A;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:50px;
+}
+
+/* ANIMACION */
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.contenedor{
+padding:40px 25px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>COBAT</h1>
+<p>Nuestros Planteles</p>
+</header>
+
+<section class="banner">
+<h1>Planteles COBAT Tamaulipas</h1>
+</section>
+
+<main class="contenedor">
+
+<h1>Conoce Nuestras Instalaciones</h1>
+
+<p class="justificado">
+Contamos con múltiples planteles en todo el estado de Tamaulipas, ofreciendo un entorno seguro, moderno y adecuado para el aprendizaje de nuestros estudiantes.
+</p>
+
+<div class="videos">
+
+<div class="card-video">
+<h2>Plantel 01 - 2 ago 2022</h2>
+
+<a href="https://www.youtube.com/watch?v=Yntfd6K6Ajc" target="_blank">
+<img src="https://img.youtube.com/vi/Yntfd6K6Ajc/hqdefault.jpg" 
+style="width:100%; border-radius:8px;">
+</a>
+
+</div>
+
+<div class="card-video">
+<h2>Plantel 01 - 13 ago 2019</h2>
+
+<a href="https://www.youtube.com/watch?v=jQdK3rGhEXk" target="_blank">
+<img src="https://img.youtube.com/vi/jQdK3rGhEXk/hqdefault.jpg" 
+style="width:100%; border-radius:8px;">
+</a>
+
+</div>
+
+<div class="card-video">
+<h2>ACTIVIADES COBAT 3 ago 2017</h2>
+
+<a href="https://www.youtube.com/watch?v=IqQm5dy5Zbc" target="_blank">
+<img src="https://img.youtube.com/vi/IqQm5dy5Zbc/hqdefault.jpg" 
+style="width:100%; border-radius:8px;">
+</a>
+
+</div>
+
+<p class="justificado">
+¡Ubica tu plantel más cercano y forma parte de la comunidad COBAT!
+</p>
+
+<div class="enlaces-retorno">
+
+<a href="#top">Ir arriba</a>
+<a href="index.html">Regresar a Inicio</a>
+
+</div>
+
+</main>
+
+<footer>
+
+<p>© 2026 Colegio de Bachilleres del Estado de Tamaulipas</p>
+
+</footer>
+
+</body>
+
+</html>

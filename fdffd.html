@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Portafolio de Evidencias | COBAT</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+:root{
+    --rojo:#B11226;
+    --rojoOscuro:#850D1C;
+    --dorado:#D8B36A;
+    --blanco:#FFFFFF;
+    --gris:#F4F4F4;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(to bottom,#ffffff,#f7f7f7);
+    color:#333;
+}
+
+/* HEADER */
+
+header{
+    position:relative;
+    overflow:hidden;
+    background:linear-gradient(135deg,var(--rojo),var(--rojoOscuro));
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+    box-shadow:0 8px 25px rgba(0,0,0,.2);
+}
+
+header::before{
+    content:'';
+    position:absolute;
+    width:500px;
+    height:500px;
+    background:rgba(255,255,255,.05);
+    border-radius:50%;
+    top:-250px;
+    right:-150px;
+}
+
+header::after{
+    content:'';
+    position:absolute;
+    width:400px;
+    height:400px;
+    background:rgba(255,255,255,.04);
+    border-radius:50%;
+    bottom:-200px;
+    left:-100px;
+}
+
+.logo{
+    width:170px;
+    height:170px;
+    border-radius:50%;
+    object-fit:cover;
+    background:white;
+    padding:10px;
+    margin-bottom:20px;
+
+    box-shadow:
+    0 0 0 6px var(--dorado),
+    0 10px 30px rgba(0,0,0,.25);
+
+    animation:flotar 4s ease-in-out infinite;
+}
+
+header h1{
+    font-size:3rem;
+    font-weight:800;
+    text-transform:uppercase;
+}
+
+header h2{
+    margin-top:10px;
+    color:#f4dca6;
+    font-weight:500;
+    letter-spacing:2px;
+}
+
+.info-equipo{
+    margin-top:30px;
+    display:inline-block;
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(10px);
+    padding:20px 35px;
+    border-radius:20px;
+}
+
+.info-equipo p{
+    margin:8px 0;
+}
+
+/* TITULO */
+
+.titulo{
+    text-align:center;
+    margin:60px 20px 40px;
+}
+
+.titulo h2{
+    color:var(--rojo);
+    font-size:2rem;
+}
+
+.titulo p{
+    margin-top:10px;
+    color:#666;
+}
+
+/* PROYECTOS */
+
+.contenedor{
+    width:90%;
+    max-width:1300px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+
+    padding-bottom:60px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(177,18,38,.25);
+}
+
+.icono{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    margin:auto;
+    margin-bottom:20px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    background:linear-gradient(135deg,var(--rojo),var(--rojoOscuro));
+    color:white;
+    font-size:2rem;
+}
+
+.card h3{
+    color:var(--rojo);
+    margin-bottom:15px;
+}
+
+.card a{
+    display:inline-block;
+    text-decoration:none;
+    background:var(--rojo);
+    color:white;
+    padding:12px 28px;
+    border-radius:30px;
+    transition:.3s;
+    font-weight:600;
+}
+
+.card a:hover{
+    background:var(--dorado);
+    color:var(--rojoOscuro);
+}
+
+/* FOOTER */
+
+footer{
+    background:linear-gradient(135deg,var(--rojoOscuro),var(--rojo));
+    color:white;
+    text-align:center;
+    padding:35px 20px;
+}
+
+footer p{
+    margin:5px 0;
+}
+
+/* ANIMACIONES */
+
+@keyframes flotar{
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-10px);
+    }
+}
+
+</style>
+</head>
+<body>
+
+<header>
+
+    <!-- LOGO -->
+    <img src="logo-cobat.png" alt="Logo COBAT" class="logo">
+
+    <h1>SUBMÓDULO 1</h1>
+    <h1>PÁGINAS DE DISEÑO WEB</h1>
+
+    <h2>CIERRE DE TERCER PARCIAL</h2>
+
+    <div class="info-equipo">
+        <p><strong>Integrantes del equipo</strong></p>
+
+        <p>Joan Martín Briseño De La Rosa | N.4</p>
+
+        <p>Pedro Hernández Cerdán | N.18</p>
+
+        <p>Misael Espejo Reséndez | N.33</p>
+    </div>
+
+</header>
+
+<section class="titulo">
+    <h2>Portafolio de Evidencias</h2>
+    <p>
+        Sitio web que reúne los proyectos desarrollados durante el semestre
+        en el Submódulo 1.
+    </p>
+</section>
+
+<section class="contenedor">
+
+    <div class="card">
+        <div class="icono">1</div>
+        <h3>Restaurante 1</h3>
+        <a href="menu.html">Ver Proyecto</a>
+    </div>
+
+    <div class="card">
+        <div class="icono">2</div>
+        <h3>Cobat 2</h3>
+        <a href="index.html">Ver Proyecto</a>
+    </div>
+
+    <div class="card">
+        <div class="icono">3</div>
+        <h3>Trabajos 3</h3>
+        <a href="Puro cobat del 604.html">Ver Proyecto</a>
+    </div>
+
+    <div class="card">
+        <div class="icono">4</div>
+        <h3>Horario 4</h3>
+        <a href="horario escolar.html">Ver Proyecto</a>
+    </div>
+
+    <div class="card">
+        <div class="icono">5</div>
+        <h3>Blog 5</h3>
+        <a href="blog.html">Ver Proyecto</a>
+    </div>
+
+    <div class="card">
+        <div class="icono">6</div>
+        <h3>Posicionamiento 6</h3>
+        <a href="posicionamiento.html">Ver Proyecto</a>
+    </div>
+
+    <div class="card">
+        <div class="icono">7</div>
+        <h3>relativo 7</h3>
+        <a href="relativo.html">Ver Proyecto</a>
+    </div>
+
+</section>
+
+<footer>
+
+    <p><strong>COBAT Plantel 01 Nuevo Laredo</strong></p>
+
+    <p>Submódulo 1 - Páginas de Diseño Web</p>
+
+    <p>Ciclo Escolar 2025 - 2026</p>
+
+    <p style="margin-top:10px;">
+        © Todos los derechos reservados
+    </p>
+
+</footer>
+
+</body>
+</html>

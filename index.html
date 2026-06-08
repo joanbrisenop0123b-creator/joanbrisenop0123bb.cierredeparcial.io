@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>COBAT | Colegio de Bachilleres del Estado De Tamaulipas Plantel 01 "Ramiro Espericuenta Reyna"</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- FAVICON -->
+    <link rel="icon" href="https://pbs.twimg.com/profile_images/1798469218972663808/SfOv1oV6_400x400.jpg">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+.redes-sociales{
+text-align:center;
+}
+
+.redes-sociales a{
+display:block;
+color:white;
+text-decoration:none;
+margin-top:10px;
+transition:.3s;
+font-size:16px;
+}
+
+.redes-sociales a i{
+margin-right:8px;
+font-size:18px;
+}
+
+.redes-sociales a:hover{
+color:#FFD700;
+transform:translateY(-2px);
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+footer p{
+margin:5px 0;
+}
+
+/* COLORES COBAT */
+
+:root{
+--rojo:#A6192E;
+--rojo-oscuro:#7A1022;
+--dorado:#C9A66B;
+--beige:#F5F2EB;
+--gris:#555;
+}
+
+body{
+background:var(--beige);
+color:#333;
+}
+
+/* BARRA SUPERIOR */
+
+.topbar{
+background:var(--rojo);
+color:white;
+padding:8px 50px;
+display:flex;
+justify-content:space-between;
+font-size:14px;
+}
+
+/* HEADER */
+
+header{
+background:white;
+padding:18px 50px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 2px 15px rgba(0,0,0,.08);
+position:sticky;
+top:0;
+z-index:1000;
+border-bottom:3px solid var(--dorado);
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:var(--rojo);
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:30px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:var(--rojo);
+font-weight:500;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:var(--dorado);
+}
+
+/* HERO */
+
+.hero{
+height:520px;
+background:linear-gradient(rgba(166,25,46,.85),rgba(166,25,46,.85)),
+url('https://www.cobat.edu.mx/wp-content/uploads/sites/79/2012/03/CLASE_P01.jpg') center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:0 60px;
+color:white;
+animation:fadeIn 1.2s ease;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:18px;
+margin-bottom:25px;
+}
+
+.btn{
+background:var(--dorado);
+padding:12px 28px;
+text-decoration:none;
+color:white;
+border-radius:6px;
+transition:.3s;
+}
+
+.btn:hover{
+background:var(--rojo-oscuro);
+}
+
+/* SECCIONES */
+
+.section{
+padding:80px 60px;
+}
+
+.title{
+font-size:30px;
+margin-bottom:40px;
+color:var(--rojo);
+border-left:6px solid var(--dorado);
+padding-left:15px;
+}
+
+/* NOTICIAS */
+
+.news{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+transition:.4s;
+border-top:4px solid var(--dorado);
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card-content{
+padding:20px;
+}
+
+/* SERVICIOS */
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.service{
+background:white;
+padding:30px;
+text-align:center;
+border-radius:12px;
+box-shadow:0 5px 20px rgba(0,0,0,.06);
+transition:.3s;
+border-bottom:3px solid var(--dorado);
+}
+
+.service:hover{
+transform:translateY(-6px);
+}
+
+/* MENSAJE */
+
+.mensaje{
+background:white;
+padding:40px;
+border-radius:12px;
+box-shadow:0 5px 20px rgba(0,0,0,.05);
+line-height:1.6;
+border-left:4px solid var(--dorado);
+}
+
+/* FOOTER */
+
+footer{
+background:var(--rojo);
+color:white;
+padding:50px;
+border-top:4px solid var(--dorado);
+}
+
+.footer-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:40px;
+}
+
+/* REDES */
+
+.redes-sociales a{
+display:block;
+color:white;
+text-decoration:none;
+margin-top:8px;
+transition:.3s;
+}
+
+.redes-sociales a:hover{
+color:var(--dorado);
+}
+
+/* ANIMACION */
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:35px;
+}
+
+.section{
+padding:60px 25px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="topbar">
+<div>Colegio de Bachilleres del Estado De Tamaulipas Plantel 01 "Ramiro Espericuenta Reyna</div>
+<div>Portal Oficial COBAT. SUMODULO 1 "Paginas Web"</div>
+</div>
+
+<header>
+<div class="logo">COBAT</div>
+
+<nav>
+<ul>
+<li><a href="index.html">Inicio</a></li>
+<li><a href="mision_vision.html">Misión y Visión</a></li>
+<li><a href="historia.html">Historia</a></li>
+<li><a href="planteles.html">Planteles</a></li>
+<li><a href="admisiones.html">Admisiones</a></li>
+</ul>
+</nav>
+
+</header>
+
+<section class="hero">
+<div>
+<h1>Colegio de Bachilleres de Tamaulipas</h1>
+<p>Formando estudiantes con educación media superior de calidad</p>
+<a href="#" class="btn">Conocer Más</a>
+</div>
+</section>
+
+<section class="section">
+<h2 class="title">Noticias Destacadas</h2>
+
+<div class="news">
+
+<div class="card">
+<img src="https://www.cobat.edu.mx/wp-content/uploads/sites/79/2012/03/FACHADA_P01.jpg">
+<div class="card-content">
+<h3>Evento Académico</h3>
+<p>Participación estudiantil en actividades académicas.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://www.cobat.edu.mx/wp-content/uploads/sites/79/2012/03/COMPUTO_P01.jpg">
+<div class="card-content">
+<h3>Convocatoria</h3>
+<p>Proceso de inscripción disponible.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://liderweb.mx/wp-content/uploads/2025/09/COBAT1.jpg">
+<div class="card-content">
+<h3>Actividades Deportivas</h3>
+<p>Eventos deportivos entre planteles.</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<h2 class="title">Servicios Escolares</h2>
+
+<div class="services">
+
+<div class="service">
+<h3>Convocatorias</h3>
+<p>Información oficial</p>
+</div>
+
+<div class="service">
+<h3>Calendario Escolar</h3>
+<p>Eventos importantes</p>
+</div>
+
+<div class="service">
+<h3>Planteles</h3>
+<p>Ubicaciones COBAT</p>
+</div>
+
+<div class="service">
+<h3>Admisiones</h3>
+<p>Proceso de ingreso</p>
+</div>
+
+</div>
+
+<footer class="footer">
+    <a href="home.html" class="boton-volver">⬅ Volver al menú</a>
+</footer>
+
+</section>
+
+<section class="section">
+<h2 class="title">Mensaje Institucional</h2>
+
+<div class="mensaje">
+El Colegio de Bachilleres del Estado de Tamaulipas tiene como objetivo brindar educación media superior de calidad, formando estudiantes con valores, conocimientos y habilidades para su desarrollo profesional y personal.
+</div>
+
+</section>
+
+<footer>
+
+<div class="footer-grid">
+
+<div>
+<h3>COBAT</h3>
+<p>Educación Media Superior</p>
+</div>
+
+<div>
+
+<h3>Contacto</h3>
+<p>cobat@tamaulipas.gob.mx</p>
+
+<h3>Alumnos</h3>
+
+<p><strong>Joan Briseño</strong></p>
+<p>Correo: joan.briseno.p0123b@cobat.edu.mx</p>
+<p>N. Lista: 4</p>
+<p>Grupo: 604 Informática</p>
+
+<br>
+
+<p><strong>Pedro Hernández</strong></p>
+<p>Correo: pedro.hernandez.p0123b@cobat.edu.mx</p>
+<p>N. Lista: 8</p>
+<p>Grupo: 604 Informática</p>
+
+<br>
+
+<p><strong>Jesús Espejo</strong></p>
+<p>Correo: jesus.espejo.p0123b@cobat.edu.mx</p>
+<p>N. Lista: 11</p>
+<p>Grupo: 604 Informática</p>
+
+</div>
+
+<div class="redes-sociales">
+
+<h3>Redes Sociales</h3>
+
+<a href="https://www.facebook.com/cbt012013/?locale=es_LA" target="_blank">
+<i class="fab fa-facebook"></i> Facebook
+</a>
+
+<a href="https://www.instagram.com/cobat_01/" target="_blank">
+<i class="fab fa-instagram"></i> Instagram
+</a>
+
+<a href="https://www.youtube.com/user/cobat01/videos?app=desktop&view=0&sort=dd&shelf_id=0" target="_blank">
+<i class="fab fa-youtube"></i> YouTube
+</a>
+
+
+</div>
+
+</main>
+
+<footer>
+
+<p>© 2026 Colegio de Bachilleres del Estado de Tamaulipas</p>
+
+</footer>
+
+</body>
+
+</html>
